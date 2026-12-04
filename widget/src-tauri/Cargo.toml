@@ -28,7 +28,7 @@ tokio = { version = "=1.54.1", features = ["time"] }
 # The widget token lives in the Windows Credential Manager (DPAPI, per Windows user).
 keyring = { version = "=3.6.3", features = ["windows-native"] }
 # Daemon proof (M5): HMAC-SHA256 keyed by the token's SHA-256, over a random nonce.
-sha2 = "=0.11.1"
+sha2 = "=0.11.3"
 hmac = "=0.13.0"
 getrandom = "=0.4.3"
 # JPEG encoder for the optional window screenshot (no dependency; MIT/Apache-2.0 + IJG).
